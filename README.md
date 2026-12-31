@@ -13,11 +13,11 @@
 </p>
 
 <p align="center">
-  <a href="TU_LINKEDIN">
+  <a href="www.linkedin.com/in/erick-natanael-samperio-maldonado-7a603a255">
     <img src="https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   &nbsp;&nbsp;
-  <a href="TU_PORTAFOLIO">
+  <a href="https://supermkcg.github.io/Portfolio-web/">
     <img src="https://img.shields.io/badge/Portafolio-Visitar-198754?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
 </p>
